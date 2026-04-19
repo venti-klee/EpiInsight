@@ -1,0 +1,106 @@
+.set-drawer {
+  .ant-drawer-body {
+    padding: 0 !important;
+  }
+}
+
+.drawer-div {
+  padding: 20px 40px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 900;
+  background-color: rgba(0, 0, 0, 0.8);
+  height: 100%;
+}
+
+.drawer-div h2 {
+  margin: 0 0 30px 0;
+}
+
+.set-form {
+  .ant-form-item-label > label {
+    color: #fff;
+    font-weight: 900;
+  }
+
+  .ant-switch-checked {
+    background-color: #555555;
+  }
+
+  .ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+    border-color: #555555;
+    background-color: #555555;
+  }
+
+  .ant-radio-button-wrapper {
+    border-radius: 0 !important;
+  }
+
+  .ant-slider-rail {
+    background-color: #333;
+  }
+
+  .ant-slider-track {
+    background-color: #555555;
+  }
+
+  .ant-slider-handle::after {
+    box-shadow: 0 0 0 2px #555555;
+  }
+}
+
+.main-color,
+.secondary-color {
+  margin: 0;
+  border-radius: 0;
+  -webkit-text-stroke: 1px #000;
+  color: #fff;
+  font-weight: 900;
+  font-size: 15px;
+}
+
+.main-color {
+  margin-left: 10px;
+}
+
+.secondary-color {
+  margin-right: 10px;
+}
+
+.presets-btn,
+.sure-btn {
+  margin: 0;
+  border-radius: 0;
+  font-weight: 900;
+  font-size: 15px;
+}
+
+.ver-div {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  margin: 0 0 10px 0;
+  font-weight: 900;
+  color: #aaa;
+}
+
+.color-div {
+  display: flex;
+  margin: 5px 0;
+  cursor: pointer;
+  transition: margin 0.2s;
+}
+
+.color-div:hover {
+  margin: 5px 2px;
+}
+
+.color1,
+.color2 {
+  -webkit-text-stroke: 1px #000;
+  color: #fff;
+  padding: 7px 15px;
+  font-weight: 900;
+  font-size: 15px;
+  width: 80px;
+}
