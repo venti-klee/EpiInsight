@@ -5,12 +5,12 @@ import PK from '../../package.json';
 import { Config } from '../types';
 import './SetDrawer.scss';
 
-// 图片资源
-const onImg = require('../assets/img/on.png');
-const offImg = require('../assets/img/off.png');
-const lzImg = require('../assets/img/lz.png');
-const hyImg = require('../assets/img/hy.png');
-const bzImg = require('../assets/img/bz.png');
+// 图片资源 - 使用 Vite 的导入方式
+import onImg from '../assets/img/on.png';
+import offImg from '../assets/img/off.png';
+import lzImg from '../assets/img/lz.png';
+import hyImg from '../assets/img/hy.png';
+import bzImg from '../assets/img/bz.png';
 
 interface SetDrawerProps {
   isDrawer: boolean;

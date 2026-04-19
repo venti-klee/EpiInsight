@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, useCallback } from 'react';
 import './AddNumber.scss';
 
 interface AddNumberProps {
@@ -15,25 +15,34 @@ const AddNumber: React.FC<AddNumberProps> = ({
   const [addNum, setAddNum] = useState<string>('0');
   const oldValueRef = useRef<number>(0);
   const animationRef = useRef<NodeJS.Timeout | null>(null);
+  const valueRef = useRef(value);
+  const timeRef = useRef(time);
+  const thousandSignRef = useRef(thousandSign);
 
-  const startAnimation = useRef(() => {
+  useEffect(() => {
+    valueRef.current = value;
+    timeRef.current = time;
+    thousandSignRef.current = thousandSign;
+  }, [value, time, thousandSign]);
+
+  const startAnimation = useCallback(() => {
     if (animationRef.current) {
       clearInterval(animationRef.current);
     }
 
-    const targetValue = value - oldValueRef.current;
-    const step = (targetValue * 10) / (time * 100);
+    const targetValue = valueRef.current - oldValueRef.current;
+    const step = (targetValue * 10) / (timeRef.current * 100);
     let current = 0;
     let start = oldValueRef.current;
 
     animationRef.current = setInterval(() => {
       start += step;
       
-      if (start > value) {
+      if (start > valueRef.current) {
         if (animationRef.current) {
           clearInterval(animationRef.current);
         }
-        start = value;
+        start = valueRef.current;
         animationRef.current = null;
       }
 
@@ -44,19 +53,19 @@ const AddNumber: React.FC<AddNumberProps> = ({
       current = Math.floor(start);
       oldValueRef.current = current;
 
-      if (thousandSign) {
+      if (thousandSignRef.current) {
         setAddNum(current.toString().replace(/(\d)(?=(?:\d{3}[+]?)+$)/g, '$1,'));
       } else {
         setAddNum(current.toString());
       }
     }, 10);
-  });
+  }, []);
 
   useEffect(() => {
     oldValueRef.current = 0;
     setAddNum('0');
-    startAnimation.current();
-  }, [value, time, thousandSign]);
+    startAnimation();
+  }, [value, startAnimation]);
 
   useEffect(() => {
     return () => {

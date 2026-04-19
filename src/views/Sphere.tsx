@@ -4,8 +4,8 @@ import { MeshLine, MeshLineMaterial } from 'three.meshline';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls';
 import gsap from 'gsap';
 import * as echarts from 'echarts';
-import { Button, Drawer, Spin, Icon } from 'antd';
-import { SettingOutlined, CloseOutlined, ListOutlined, BarChartOutlined, ReloadOutlined } from '@ant-design/icons';
+import { Button, Drawer, Spin } from 'antd';
+import { SettingOutlined, ListOutlined, BarChartOutlined } from '@ant-design/icons';
 import './Sphere.scss';
 import countryPosition from '../assets/json/countryPosition.json';
 import tempData from '../assets/json/tempWorldData.json';
@@ -14,23 +14,23 @@ import tempIpData from '../assets/json/tempIpData.json';
 import PK from '../../package.json';
 import { AllData, CountryData, ProvinceData, UserMsg, Config } from '../types';
 
-// 图片资源
-const universeImg = require('../assets/img/universe.jpg');
-const starImg = require('../assets/img/star.jpg');
-const earthImg = require('../assets/img/earth.jpg');
-const earthNightImg = require('../assets/img/earthNight.jpg');
-const ringImg = require('../assets/img/ring_explosion.jpg');
-const earthGlowImg = require('../assets/img/earth-glow.jpg');
-const normalImg = require('../assets/img/earthNormal.jpg');
-const virusImg = require('../assets/img/virus1.png');
-const earthGrayscale = require('../assets/img/map_inverted.png');
-const wordImg = require('../assets/img/word.png');
-const xlsxImg = require('../assets/img/xlsx.png');
-const onImg = require('../assets/img/on.png');
-const offImg = require('../assets/img/off.png');
-const lzImg = require('../assets/img/lz.png');
-const hyImg = require('../assets/img/hy.png');
-const bzImg = require('../assets/img/bz.png');
+// 图片资源 - 使用 Vite 的导入方式
+import universeImg from '../assets/img/universe.jpg';
+import starImg from '../assets/img/star.jpg';
+import earthImg from '../assets/img/earth.jpg';
+import earthNightImg from '../assets/img/earthNight.jpg';
+import ringImg from '../assets/img/ring_explosion.jpg';
+import earthGlowImg from '../assets/img/earth-glow.jpg';
+import normalImg from '../assets/img/earthNormal.jpg';
+import virusImg from '../assets/img/virus1.png';
+import earthGrayscale from '../assets/img/map_inverted.png';
+import wordImg from '../assets/img/word.png';
+import xlsxImg from '../assets/img/xlsx.png';
+import onImg from '../assets/img/on.png';
+import offImg from '../assets/img/off.png';
+import lzImg from '../assets/img/lz.png';
+import hyImg from '../assets/img/hy.png';
+import bzImg from '../assets/img/bz.png';
 
 // 默认配置
 const defaultConfig: Config = {
