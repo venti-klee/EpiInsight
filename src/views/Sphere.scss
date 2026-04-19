@@ -1,0 +1,213 @@
+.sphere-container {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 10;
+}
+
+.mobile-div {
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  top: 0;
+  right: 0;
+  z-index: 30;
+  background-color: #000;
+}
+
+.top-div {
+  pointer-events: none;
+  width: 98%;
+  margin: 0 1%;
+  position: absolute;
+  right: 0;
+  z-index: 5;
+  color: #fff;
+}
+
+.name-div {
+  margin: 15px 0 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sys-name {
+  height: 60px;
+  width: 250px;
+  font-size: 25px;
+  font-weight: 900;
+  margin: 0 10vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sys-msg {
+  height: 100%;
+  font-weight: 900;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.sys-msg span {
+  margin: 0 20px;
+}
+
+#sphereDiv {
+  position: absolute;
+  top: 15px;
+  margin: 0 1%;
+  height: calc(100% - 25px);
+  width: 98%;
+  cursor: move;
+}
+
+.sphere-data-div {
+  text-align: center;
+  pointer-events: none;
+  position: absolute;
+  z-index: 5;
+  height: 74vh;
+  min-width: 250px;
+  width: 25vw;
+  margin: 15vh 0 0 5px;
+}
+
+.sphere-data-div p {
+  font-size: 20px;
+  font-weight: 900;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+.histogram-div {
+  height: calc(100% - 100px);
+  width: 100%;
+  overflow: auto;
+  pointer-events: auto;
+}
+
+#histogramDiv {
+  height: 1500px;
+  width: 100%;
+}
+
+.set-div {
+  position: absolute;
+  bottom: 0;
+  z-index: 5;
+  margin: 30px;
+}
+
+.set-div .anticon {
+  font-size: 40px;
+  transition: all 0.3s linear;
+}
+
+.set-div .anticon:hover {
+  transform: rotateZ(180deg);
+  color: #fff;
+}
+
+.num-div {
+  pointer-events: none;
+  position: absolute;
+  right: 10px;
+  z-index: 5;
+  min-width: 300px;
+  width: 20vw;
+  height: 74vh;
+  margin: 15vh 0 0 0;
+  display: flex;
+  padding-left: 20px;
+}
+
+.add-con-div,
+.add-cure-div,
+.add-die-div {
+  height: 31%;
+  margin: auto 0;
+  text-align: center;
+  color: #fff;
+  font-weight: 900;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.tit {
+  font-size: 20px;
+  margin: 5px 20px;
+  padding-right: 10px;
+}
+
+.certain-div,
+.add-cure-div,
+.add-die-div {
+  font-size: 30px;
+  margin: 5px 20px;
+  padding-right: 10px;
+}
+
+.day-tit {
+  font-size: 20px;
+  margin: 5px 20px;
+  padding-right: 10px;
+}
+
+.add-con-div {
+  border-top-left-radius: 30px;
+}
+
+.add-con-div .tit,
+.add-con-div .day-tit,
+.add-con-div .certain-div {
+  color: #ffd889;
+}
+
+.add-die-div {
+  border-bottom-left-radius: 30px;
+}
+
+.add-die-div .tit,
+.add-die-div .day-tit,
+.add-die-div .add-die-div {
+  color: #ff6a6a;
+}
+
+.add-cure-div .tit,
+.add-cure-div .day-tit,
+.add-cure-div .add-cure-div {
+  color: #66f68f;
+}
+
+.btn-div {
+  position: absolute;
+  bottom: 10px;
+  z-index: 5;
+  width: 50%;
+  height: auto;
+  text-align: center;
+  margin: 0 25%;
+}
+
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.point-msg {
+  pointer-events: none;
+}
