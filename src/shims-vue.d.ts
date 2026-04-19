@@ -9,7 +9,7 @@ declare module 'three.meshline'
 declare module 'gsap'
 declare module 'three/examples/jsm/controls/OrbitControls'
 declare module 'echarts'
-declare module '@jiaminghi/data-view'
+declare module '@iamzzg/data-view/dist/vue3/datav.map.vue.esm'
 declare module 'file-saver'
 declare module "*.png"
 declare module "*.jpg"
