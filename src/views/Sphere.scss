@@ -1,0 +1,321 @@
+.sphere-container {
+  height: 100%;
+  width: 100%;
+  color: #fff;
+  background-color: #000;
+  position: relative;
+}
+
+.sphere-container .top-div {
+  pointer-events: none;
+  width: 98%;
+  margin: 0 1%;
+  position: absolute;
+  right: 0;
+  z-index: 5;
+  color: #fff;
+}
+
+.sphere-container .top-div .name-div {
+  margin: 15px 0 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sphere-container .top-div .name-div .sys-name {
+  height: 60px;
+  width: 250px;
+  font-size: 25px;
+  font-weight: 900;
+  margin: 0 10vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sphere-container .top-div .sys-msg {
+  height: 100%;
+  font-weight: 900;
+  margin: 0 auto;
+  text-align: center;
+  padding: 10px;
+}
+
+.sphere-container .top-div .sys-msg span {
+  margin: 0 20px;
+}
+
+.sphere-container #sphereDiv {
+  position: absolute;
+  top: 15px;
+  margin: 0 1%;
+  height: calc(100% - 25px);
+  width: 98%;
+  cursor: move;
+}
+
+.sphere-container .sphereDataDiv {
+  text-align: center;
+  pointer-events: none;
+  position: absolute;
+  left: 5px;
+  z-index: 5;
+  height: 74vh;
+  min-width: 250px;
+  width: 25vw;
+  margin-top: 15vh;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(0, 0, 0, 0.6);
+  box-sizing: border-box;
+}
+
+.sphere-container .sphereDataDiv p {
+  font-size: 20px;
+  font-weight: 900;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+.sphere-container .sphereDataDiv .histogramDivDiv {
+  height: calc(100% - 100px);
+  width: 100%;
+  overflow: auto;
+  pointer-events: auto;
+}
+
+.sphere-container .sphereDataDiv #histogramDiv {
+  height: 1500px;
+  width: 100%;
+}
+
+.sphere-container .set-div {
+  position: absolute;
+  bottom: 0;
+  z-index: 5;
+  margin: 30px;
+}
+
+.sphere-container .set-div .anticon {
+  transition: all 0.3s linear;
+}
+
+.sphere-container .set-div .anticon:hover {
+  transform: rotateZ(180deg);
+  color: #fff;
+}
+
+.sphere-container .numDiv {
+  pointer-events: none;
+  position: absolute;
+  right: 10px;
+  z-index: 5;
+  min-width: 300px;
+  width: 20vw;
+  height: 74vh;
+  margin-top: 15vh;
+  display: flex;
+  padding-left: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(0, 0, 0, 0.6);
+  box-sizing: border-box;
+}
+
+.sphere-container .numDiv .addconDiv,
+.sphere-container .numDiv .addcureDiv,
+.sphere-container .numDiv .addDieDiv {
+  height: 31%;
+  margin: auto 0;
+  text-align: center;
+  color: #fff;
+  font-weight: 900;
+}
+
+.sphere-container .numDiv .addconDiv .tit,
+.sphere-container .numDiv .addcureDiv .tit,
+.sphere-container .numDiv .addDieDiv .tit {
+  font-size: 20px;
+}
+
+.sphere-container .numDiv .addconDiv .day-tit,
+.sphere-container .numDiv .addcureDiv .day-tit,
+.sphere-container .numDiv .addDieDiv .day-tit {
+  font-size: 20px;
+}
+
+.sphere-container .numDiv .addconDiv {
+  border-top-left-radius: 30px;
+  display: flex;
+  flex-direction: column;
+  padding-top: 5vh;
+}
+
+.sphere-container .numDiv .addconDiv .tit,
+.sphere-container .numDiv .addconDiv .day-tit {
+  margin: 5px 20px;
+  padding-right: 10px;
+  color: #ffd889;
+}
+
+.sphere-container .numDiv .addDieDiv {
+  border-bottom-left-radius: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sphere-container .numDiv .addDieDiv .tit,
+.sphere-container .numDiv .addDieDiv .day-tit {
+  margin: 5px 20px;
+  padding-right: 10px;
+  color: #ff6a6a;
+}
+
+.sphere-container .numDiv .addcureDiv {
+  display: flex;
+  flex-direction: column;
+}
+
+.sphere-container .numDiv .addcureDiv .tit,
+.sphere-container .numDiv .addcureDiv .day-tit {
+  margin: 5px 20px;
+  padding-right: 10px;
+  color: #66f68f;
+}
+
+.sphere-container .btn-div {
+  position: absolute;
+  bottom: 10px;
+  z-index: 5;
+  width: 50%;
+  height: auto;
+  text-align: center;
+  margin: 0 25%;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.sphere-container .btn-div .btn {
+  color: #fff;
+  margin: 10px;
+  border-radius: 0;
+}
+
+.sphere-container .btn-div .btn img {
+  height: 20px;
+  margin-right: 10px;
+}
+
+.sphere-container .ant-spin-container {
+  height: 100%;
+}
+
+.sphere-container .ant-spin-nested-loading {
+  height: 100%;
+}
+
+@media screen and (max-width: 1200px) {
+  .sphere-container .sphereDataDiv {
+    width: 30vw;
+    min-width: 200px;
+  }
+
+  .sphere-container .numDiv {
+    width: 25vw;
+    min-width: 250px;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .sphere-container .sphereDataDiv {
+    width: 35vw;
+    min-width: 180px;
+    margin-top: 12vh;
+    height: 50vh;
+  }
+
+  .sphere-container .numDiv {
+    width: 35vw;
+    min-width: 200px;
+    margin-top: 12vh;
+    height: 50vh;
+    padding-left: 10px;
+  }
+
+  .sphere-container .numDiv .addconDiv,
+  .sphere-container .numDiv .addcureDiv,
+  .sphere-container .numDiv .addDieDiv {
+    height: 30%;
+  }
+
+  .sphere-container .numDiv .addconDiv .tit,
+  .sphere-container .numDiv .addcureDiv .tit,
+  .sphere-container .numDiv .addDieDiv .tit,
+  .sphere-container .numDiv .addconDiv .day-tit,
+  .sphere-container .numDiv .addcureDiv .day-tit,
+  .sphere-container .numDiv .addDieDiv .day-tit {
+    font-size: 14px;
+  }
+
+  .sphere-container .sphereDataDiv p {
+    font-size: 16px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+  }
+
+  .sphere-container .btn-div {
+    width: 80%;
+    margin: 0 10%;
+  }
+
+  .sphere-container .btn-div .btn {
+    margin: 5px;
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .sphere-container .sphereDataDiv {
+    width: 45vw;
+    min-width: 150px;
+    margin-top: 10vh;
+    height: 45vh;
+  }
+
+  .sphere-container .numDiv {
+    width: 45vw;
+    min-width: 150px;
+    margin-top: 10vh;
+    height: 45vh;
+    padding-left: 5px;
+  }
+
+  .sphere-container .numDiv .addconDiv .tit,
+  .sphere-container .numDiv .addcureDiv .tit,
+  .sphere-container .numDiv .addDieDiv .tit,
+  .sphere-container .numDiv .addconDiv .day-tit,
+  .sphere-container .numDiv .addcureDiv .day-tit,
+  .sphere-container .numDiv .addDieDiv .day-tit {
+    font-size: 12px;
+    margin: 2px 5px;
+  }
+
+  .sphere-container .sphereDataDiv p {
+    font-size: 14px;
+    margin-top: 3px;
+    margin-bottom: 10px;
+  }
+
+  .sphere-container .sphereDataDiv .histogramDivDiv {
+    height: calc(100% - 60px);
+  }
+
+  .sphere-container .btn-div {
+    width: 95%;
+    margin: 0 2.5%;
+  }
+
+  .sphere-container .btn-div .btn {
+    margin: 3px;
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+}

@@ -1,0 +1,26 @@
+.sphereTab-drawer {
+  --el-bg-color: rgba(0, 0, 0, 0);
+}
+
+.sphereTab-drawer .ant-table {
+  background-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.sphereTab-drawer .ant-table-thead > tr > th {
+  background-color: #333 !important;
+  color: #fff !important;
+}
+
+.sphereTab-drawer .ant-table-tbody > tr > td {
+  color: #fff !important;
+  border-bottom: 1px solid #333 !important;
+}
+
+.sphereTab-drawer .ant-table-tbody > tr:hover > td {
+  background-color: #333 !important;
+}
+
+.sphereTab-drawer .close-icon:hover {
+  color: #fff !important;
+  transform: rotateZ(180deg);
+}

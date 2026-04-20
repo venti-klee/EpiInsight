@@ -1,0 +1,30 @@
+.chinaTab-drawer {
+  --el-bg-color: rgba(0, 0, 0, 0);
+}
+
+.chinaTab-drawer .ant-table {
+  background-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.chinaTab-drawer .ant-table-thead > tr > th {
+  background-color: #333 !important;
+  color: #fff !important;
+}
+
+.chinaTab-drawer .ant-table-tbody > tr > td {
+  color: #fff !important;
+  border-bottom: 1px solid #333 !important;
+}
+
+.chinaTab-drawer .ant-table-tbody > tr:hover > td {
+  background-color: #333 !important;
+}
+
+.chinaTab-drawer .ant-table-expanded-row {
+  background-color: #333333 !important;
+}
+
+.chinaTab-drawer .close-icon:hover {
+  color: #fff !important;
+  transform: rotateZ(180deg);
+}

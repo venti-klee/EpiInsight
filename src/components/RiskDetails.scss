@@ -1,0 +1,57 @@
+.RiskDetails-div {
+  height: 100%;
+  width: 100%;
+  color: #fff;
+}
+
+.RiskDetails-div .places-div {
+  background-color: #333;
+  width: 100%;
+  display: flex;
+}
+
+.RiskDetails-div .places-div .h-p,
+.RiskDetails-div .places-div .m-p {
+  color: #ff6a6a;
+  width: 50%;
+}
+
+.RiskDetails-div .places-div .h-p p,
+.RiskDetails-div .places-div .m-p p {
+  text-align: center;
+  margin: 5px 0;
+}
+
+.RiskDetails-div .places-div .m-p {
+  color: #ffd889;
+}
+
+.RiskDetails-div .tag-tex {
+  margin: 2px !important;
+  width: 96% !important;
+  overflow: hidden !important;
+  padding: 0 10px !important;
+  justify-content: left !important;
+}
+
+.RiskDetails-div .ant-table {
+  background-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.RiskDetails-div .ant-table-thead > tr > th {
+  background-color: #333 !important;
+  color: #fff !important;
+}
+
+.RiskDetails-div .ant-table-tbody > tr > td {
+  color: #fff !important;
+  border-bottom: 1px solid #333 !important;
+}
+
+.RiskDetails-div .ant-table-tbody > tr:hover > td {
+  background-color: #333 !important;
+}
+
+.RiskDetails-div .ant-table-expanded-row {
+  background-color: #333333 !important;
+}

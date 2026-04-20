@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  color: #fff;
+  background-color: #000;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.ant-drawer-body {
+  padding: 0 !important;
+}
+
+.ant-drawer-content {
+  background-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.ant-table {
+  background-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.ant-table-thead > tr > th {
+  background-color: #333 !important;
+  color: #fff !important;
+}
+
+.ant-table-tbody > tr > td {
+  color: #fff !important;
+  border-bottom: 1px solid #333 !important;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background-color: #333 !important;
+}
+
+.ant-btn {
+  border-radius: 0 !important;
+}
+
+.ant-input {
+  border-radius: 0 !important;
+}
+
+.ant-switch-checked {
+  background-color: #555555 !important;
+}
+
+.ant-radio-button-wrapper-checked:not(.ant-radio-button-wrapper-disabled) {
+  border-color: #555555 !important;
+  background-color: #555555 !important;
+}
+
+.ant-slider-track {
+  background-color: #555555 !important;
+}
+
+.ant-slider:hover .ant-slider-track {
+  background-color: #555555 !important;
+}
+
+.ant-slider-handle::after {
+  box-shadow: 0 0 0 2px #555555 !important;
+}
+
+.ant-slider:hover .ant-slider-handle::after {
+  box-shadow: 0 0 0 2px #555555 !important;
+}
+
+.ant-popover {
+  padding: 0;
+}
+
+.ant-popover-inner {
+  background-color: #333 !important;
+}
+
+.ant-tag {
+  margin: 2px !important;
+  width: 96% !important;
+  overflow: hidden !important;
+  padding: 0 10px !important;
+  justify-content: left !important;
+}
+
+.ant-tooltip {
+  max-width: 400px !important;
+}
+
+.ant-tooltip-inner {
+  background-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.ant-drawer-mask {
+  background-color: rgba(0, 0, 0, 0.45) !important;
+}
+
+.ant-table-row-expand-icon-cell {
+  background-color: transparent !important;
+}
+
+.ant-table-expanded-row {
+  background-color: #333333 !important;
+}
