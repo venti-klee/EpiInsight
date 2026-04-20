@@ -2,7 +2,7 @@ import { createApp } from 'vue'
 import App from './App.vue'
 import router from './router'
 import ElementPlus from 'element-plus'
-import dataV from '@jiaminghi/data-view'
+import dataV from '@iamzzg/data-view/dist/vue3/datav.map.vue.esm'
 import 'element-plus/dist/index.css'
 import * as ElementPlusIconsVue from '@element-plus/icons-vue'//添加elementplus图标
 
