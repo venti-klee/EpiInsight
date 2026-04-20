@@ -1,0 +1,128 @@
+.chinaEchart-drawer {
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #fff;
+}
+
+.chinaEchart-drawer .my-header {
+  z-index: 5;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chinaEchart-drawer .my-header .header-title {
+  font-size: 20px;
+  font-weight: 900;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chinaEchart-drawer .my-header .header-title .anticon {
+  margin-right: 10px;
+  color: #1890ff;
+}
+
+.chinaEchart-drawer .my-header .header-num div {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.chinaEchart-drawer .my-header .header-num div span {
+  color: #ffd889;
+  font-size: 18px;
+  margin: 0 5px;
+  font-weight: 900;
+}
+
+.chinaEchart-drawer .my-header .header-num div span:nth-child(3) {
+  color: #66f68f;
+}
+
+.chinaEchart-drawer .my-header .header-num div span:nth-child(5) {
+  color: #ff6a6a;
+}
+
+.chinaEchart-drawer .my-content {
+  height: 100%;
+  width: 100%;
+  background-color: #000;
+}
+
+.chinaEchart-drawer .my-content .left-div,
+.chinaEchart-drawer .my-content .center-div,
+.chinaEchart-drawer .my-content .right-div {
+  position: absolute;
+  top: 0;
+  padding: 70px 0 10px 0;
+  height: 100%;
+  overflow: auto;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.chinaEchart-drawer .my-content .left-div .item-div,
+.chinaEchart-drawer .my-content .center-div .item-div,
+.chinaEchart-drawer .my-content .right-div .item-div {
+  height: 33%;
+  margin: auto 0;
+  text-align: center;
+  color: #fff;
+  font-weight: 900;
+  padding: 10px;
+}
+
+.chinaEchart-drawer .my-content .left-div .item-div .tit,
+.chinaEchart-drawer .my-content .center-div .item-div .tit,
+.chinaEchart-drawer .my-content .right-div .item-div .tit {
+  font-size: 18px;
+}
+
+.chinaEchart-drawer .my-content .left-div {
+  width: 20%;
+  left: 5px;
+}
+
+.chinaEchart-drawer .my-content .center-div {
+  width: 45%;
+  left: 23%;
+}
+
+.chinaEchart-drawer .my-content .center-div .china-map-div {
+  height: 45%;
+  padding: 10px;
+}
+
+.chinaEchart-drawer .my-content .center-div .china-map-div .china-map {
+  height: 100%;
+  width: 100%;
+}
+
+.chinaEchart-drawer .my-content .center-div .history-line-div {
+  height: 55%;
+  padding: 10px;
+}
+
+.chinaEchart-drawer .my-content .center-div .history-line-div .history-line {
+  height: 100%;
+  width: 100%;
+}
+
+.chinaEchart-drawer .my-content .right-div {
+  width: 28%;
+  right: 5px;
+}
+
+.chinaEchart-drawer .my-content .right-div .item-div:nth-child(1) {
+  border-top-left-radius: 30px;
+}
+
+.chinaEchart-drawer .my-content .right-div .item-div:nth-child(3) {
+  border-bottom-left-radius: 30px;
+}
