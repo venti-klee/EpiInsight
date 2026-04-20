@@ -845,12 +845,21 @@ const Sphere: React.FC = () => {
   }
 
   const onWindowResize = () => {
-    if (!cameraRef.current || !rendererRef.current || !sphereDivRef.current) return
+    if (cameraRef.current && rendererRef.current && sphereDivRef.current) {
+      cameraRef.current.aspect = window.innerWidth / window.innerHeight
+      cameraRef.current.updateProjectionMatrix()
+      rendererRef.current.setSize(window.innerWidth, window.innerHeight)
+    }
 
-    cameraRef.current.aspect = window.innerWidth / window.innerHeight
-    cameraRef.current.updateProjectionMatrix()
-    rendererRef.current.setSize(window.innerWidth, window.innerHeight)
-    initEchart(sphereData, allData)
+    if (sphereData.length > 0) {
+      initEchart(sphereData, allData)
+    }
+
+    if (histogramChartRef.current) {
+      setTimeout(() => {
+        histogramChartRef.current?.resize()
+      }, 100)
+    }
   }
 
   const sortFun = (arr: any[]) => {
